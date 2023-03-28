@@ -6,4 +6,5 @@ Welcome to the game wiki!
 
 ## 目的別コード例
 
+- [マウス操作](mouse.md)
 
