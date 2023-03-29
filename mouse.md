@@ -8,22 +8,20 @@
 import pyxel
 pyxel.init(64, 64)
 
-toggle = 0
+toggle = False
 def update():
     global toggle
     if pyxel.btnp(pyxel.MOUSE_BUTTON_LEFT):
-        toggle = 1 - toggle
+        toggle = not(toggle)
     return
 
 def draw():
     pyxel.cls(1)
-    pyxel.rectb(2,2,60,60,10)
-    pyxel.text(8,28,"Hello world!",7)
+    pyxel.text(1,1,str(toggle),7)
     if toggle:
-        pyxel.pal(1,7)
-        pyxel.pal(7,1)
+        pyxel.rect(10,10,44,44,10)
     else:
-        pyxel.pal()
+        pyxel.rectb(10,10,44,44,10)
     return
 
 pyxel.run(update, draw)
